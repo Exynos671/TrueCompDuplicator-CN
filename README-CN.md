@@ -16,8 +16,8 @@
 
 | 资产 | 说明 |
 | --- | --- |
-| `TrueCompDuplicator-CN-v3.9.14.jsx` | 汉化后的脚本（UTF-8 带 BOM） |
-| `TrueCompDuplicator-CN-v3.9.14.zip` | 脚本 + 中英文 README、版权声明与发布说明 |
+| `TrueCompDuplicator-CN-v3.9.14-cn.jsx` | 汉化后的脚本（UTF-8 带 BOM） |
+| `TrueCompDuplicator-CN-v3.9.14-cn.zip` | 脚本 + 中英文 README、版权声明与发布说明 |
 
 也可以直接使用仓库中的源文件：[release/True Comp Duplicator CN.jsx](<release/True Comp Duplicator CN.jsx>)。
 

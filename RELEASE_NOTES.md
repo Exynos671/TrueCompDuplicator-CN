@@ -24,10 +24,10 @@ An unofficial Simplified Chinese localization release of True Comp Duplicator fo
 
 | Asset | Description |
 | --- | --- |
-| `TrueCompDuplicator-CN-v3.9.14.jsx` | Localized script (UTF-8 with BOM) |
-| `TrueCompDuplicator-CN-v3.9.14.zip` | Script, English/Chinese README, notice, and release notes |
+| `TrueCompDuplicator-CN-v3.9.14-cn.jsx` | Localized script (UTF-8 with BOM) |
+| `TrueCompDuplicator-CN-v3.9.14-cn.zip` | Script, English/Chinese README, notice, and release notes |
 
-**SHA-256 of `TrueCompDuplicator-CN-v3.9.14.jsx`:**  
+**SHA-256 of `TrueCompDuplicator-CN-v3.9.14-cn.jsx`:**  
 `94B40F48D6B859F8FB28E612B238E99C8CC5F48C436A3EA01409450C55B909C3`
 
 ## Installation

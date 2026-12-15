@@ -16,8 +16,8 @@ Grab the latest release assets from the [Releases](https://github.com/Exynos671/
 
 | Asset | Description |
 | --- | --- |
-| `TrueCompDuplicator-CN-v3.9.14.jsx` | The localized script (UTF-8 with BOM) |
-| `TrueCompDuplicator-CN-v3.9.14.zip` | Script plus English/Chinese README, notice, and release notes |
+| `TrueCompDuplicator-CN-v3.9.14-cn.jsx` | The localized script (UTF-8 with BOM) |
+| `TrueCompDuplicator-CN-v3.9.14-cn.zip` | Script plus English/Chinese README, notice, and release notes |
 
 You can also use the source file directly: [release/True Comp Duplicator CN.jsx](<release/True Comp Duplicator CN.jsx>).
 

@@ -24,10 +24,10 @@
 
 | 资产 | 说明 |
 | --- | --- |
-| `TrueCompDuplicator-CN-v3.9.14.jsx` | 汉化脚本（UTF-8 带 BOM） |
-| `TrueCompDuplicator-CN-v3.9.14.zip` | 脚本、中英文 README、版权声明和发布说明 |
+| `TrueCompDuplicator-CN-v3.9.14-cn.jsx` | 汉化脚本（UTF-8 带 BOM） |
+| `TrueCompDuplicator-CN-v3.9.14-cn.zip` | 脚本、中英文 README、版权声明和发布说明 |
 
-**`TrueCompDuplicator-CN-v3.9.14.jsx` 的 SHA-256：**  
+**`TrueCompDuplicator-CN-v3.9.14-cn.jsx` 的 SHA-256：**  
 `94B40F48D6B859F8FB28E612B238E99C8CC5F48C436A3EA01409450C55B909C3`
 
 ## 安装方法
