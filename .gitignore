@@ -1,0 +1,12 @@
+# Local reference and working files (not distributed)
+True Comp Duplicator.jsx
+localization_verification_report.md
+verify_localization.py
+_scratch_*.txt
+
+# OS / editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*.tmp
